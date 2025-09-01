@@ -1,0 +1,19 @@
+# Ignore Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment folders
+venv/
+env/
+
+# Ignore local environment files
+*.env
+
+# Ignore Google service account JSON
+service_account.json
+
+# Ignore system files
+.DS_Store
+Thumbs.db

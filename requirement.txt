@@ -1,0 +1,10 @@
+Flask==2.2.5
+gunicorn
+requests
+yfinance
+pandas
+numpy
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
